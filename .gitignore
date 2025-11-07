@@ -1,0 +1,9 @@
+# Ignore "target" directories (ehere binaries are compiled).
+**/target/**
+
+# Ignore .lock files
+*.lock
+
+# Ignore "real" input data and EverybodyCodes Acces Key
+**/real*.txt
+SecurityCode.txt
